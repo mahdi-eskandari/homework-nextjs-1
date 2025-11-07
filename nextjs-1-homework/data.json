@@ -1,0 +1,102 @@
+[
+    {
+        "id": "1",
+        "name": "Vanilla Ice Cream",
+        "description": "Classic vanilla flavor, creamy and smooth",
+        "calories": 200,
+        "fat": 10,
+        "carbs": 25,
+        "protein": 4,
+        "image": "https://www.foodandwine.com/thmb/QnTrAIt3aY1g4ToQEk-jULmKMsQ=/1500x0/filters:no_upscale():max_bytes(150000):strip_icc()/vanilla-ice-cream-FT-RECIPE0324-cebca493f53c4431a0049ea65bfb4796.jpg"
+    },
+    {
+        "id": "2",
+        "name": "Chocolate Protein Bar",
+        "description": "High-protein chocolate bar for energy",
+        "calories": 250,
+        "fat": 8,
+        "carbs": 30,
+        "protein": 20,
+        "image": "https://www.unconventionalbaker.com/wp-content/uploads/2016/04/no-bake-chocolate-protein-bars-gluten-free-dairy-free-refined-sugar-free-nut-free.jpg"
+    },
+    {
+        "id": "3",
+        "name": "Strawberry Yogurt",
+        "description": "Fresh strawberry yogurt, rich in protein",
+        "calories": 150,
+        "fat": 3,
+        "carbs": 18,
+        "protein": 8,
+        "image": "https://cravinghomecooked.com/wp-content/uploads/2025/07/frozen-strawberry-yogurt-1-8.jpg"
+    },
+    {
+        "id": "4",
+        "name": "Banana Smoothie",
+        "description": "Creamy banana smoothie with added whey protein",
+        "calories": 180,
+        "fat": 2,
+        "carbs": 28,
+        "protein": 10,
+        "image": "https://thebakersalmanac.com/wp-content/uploads/2019/03/chocolate-banana-smoothie-new-recipe-image.jpg"
+    },
+    {
+        "id": "5",
+        "name": "Peanut Butter Protein Ball",
+        "description": "Snack-sized protein balls with peanut butter",
+        "calories": 120,
+        "fat": 6,
+        "carbs": 10,
+        "protein": 8,
+        "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ4DBmwoP1yYfR49m9axFI1rFcqU2WVG_3opl3Q7-bkloOUehgthhsUnhtdOR6WuLnWlNU&usqp=CAU"
+    },
+    {
+        "id": "6",
+        "name": "Blueberry Ice Cream",
+        "description": "Creamy ice cream with real blueberries",
+        "calories": 210,
+        "fat": 11,
+        "carbs": 26,
+        "protein": 3,
+        "image": "https://www.secondrecipe.com/wp-content/uploads/2022/03/vegan-blueberry-ice-cream.jpg"
+    },
+    {
+        "id": "7",
+        "name": "Vanilla Protein Shake",
+        "description": "High-protein shake with vanilla flavor",
+        "calories": 190,
+        "fat": 4,
+        "carbs": 15,
+        "protein": 25,
+        "image": "https://files.ketodietapp.com/Blog/files/2021/08/keto-vanilla-high-protein-smoothie-5.jpg"
+    },
+    {
+        "id": "8",
+        "name": "Chocolate Ice Cream",
+        "description": "Rich chocolate flavor, creamy and delicious",
+        "calories": 220,
+        "fat": 12,
+        "carbs": 24,
+        "protein": 4,
+        "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSu_CXipj7coguE-J25NdIPNSvvImPLFCuGDQ&s"
+    },
+    {
+        "id": "9",
+        "name": "Greek Yogurt",
+        "description": "Thick and creamy Greek yogurt, plain flavor",
+        "calories": 140,
+        "fat": 3,
+        "carbs": 10,
+        "protein": 12,
+        "image": "https://afoodcentriclife.com/wp-content/uploads/2012/06/greek-yogurt-parfaits-square-crop-single-parfait-1938.jpg"
+    },
+    {
+        "id": "10",
+        "name": "Strawberry Protein Bar",
+        "description": "Delicious strawberry-flavored protein bar",
+        "calories": 230,
+        "fat": 7,
+        "carbs": 28,
+        "protein": 18,
+        "image": "https://inspirationapron.com/wp-content/uploads/2023/03/image-9.jpeg"
+    }
+]
